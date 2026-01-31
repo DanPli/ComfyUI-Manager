@@ -42766,6 +42766,17 @@
             ],
             "install_type": "unzip",
             "description": "This is a node to convert an image into a CMYK Halftone dot image."
+        },
+        {
+            "author": "DanPli",
+            "title": "Flux 2 Empty Latent Presets",
+            "id": "DanPli",
+            "reference": "https://github.com/DanPli/ComfyUI-Flux2LatentPresets",
+            "files": [
+                "https://github.com/DanPli/ComfyUI-Flux2LatentPresets"
+            ],
+            "install_type": "unzip",
+            "description": "This is a node to convert an image into a CMYK Halftone dot image."
         }
     ]
 }
